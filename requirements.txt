@@ -1,0 +1,6 @@
+typer
+rich
+convertapi
+python-dotenv
+tenacity
+requests
